@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-09-24T00:00:00Z",
     "model": "claude-sonnet-5",
     "prompt_version": "interpretation-v1",
@@ -14,7 +15,10 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39706-Hd1e101", "bt67yj-k39706-Hd1e103"]
+      "context_ids": [
+        "bt67yj-k39706-Hd1e101",
+        "bt67yj-k39706-Hd1e103"
+      ]
     }
   },
   "bt67yj-k39706-d1e113": {
@@ -23,11 +27,16 @@
       "Being everywhere is proper to God, as omnipresence and eternity together are properties Scripture and the Fathers ascribe uniquely to God.",
       "The Fathers used the argument from the Holy Spirit's omnipresence to prove the Spirit is not a creature, against the Arians."
     ],
-    "concepts": ["divine omnipresence as a proper attribute", "anti-Arian argument from the Holy Spirit's omnipresence"],
+    "concepts": [
+      "divine omnipresence as a proper attribute",
+      "anti-Arian argument from the Holy Spirit's omnipresence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39706-d1e106"]
+      "context_ids": [
+        "bt67yj-k39706-d1e106"
+      ]
     }
   },
   "bt67yj-k39706-d1e148": {
@@ -38,11 +47,17 @@
       "This is Aquinas's own formulation: being everywhere belongs to God properly and per se, since in any place posited, God must be there according to himself, not according to a part.",
       "This doctrine holds true according to the three previously established modes: power, presence, and essence."
     ],
-    "concepts": ["primary and per se omnipresence", "derivative/contingent omnipresence of creatures", "whole vs. partial presence"],
+    "concepts": [
+      "primary and per se omnipresence",
+      "derivative/contingent omnipresence of creatures",
+      "whole vs. partial presence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39706-d1e113"]
+      "context_ids": [
+        "bt67yj-k39706-d1e113"
+      ]
     }
   },
   "bt67yj-k39706-d1e202": {
@@ -50,11 +65,15 @@
     "claims": [
       "Being everywhere, in the sense established, cannot be communicated to any creature."
     ],
-    "concepts": ["incommunicability of omnipresence"],
+    "concepts": [
+      "incommunicability of omnipresence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39706-d1e148"]
+      "context_ids": [
+        "bt67yj-k39706-d1e148"
+      ]
     }
   },
   "bt67yj-k39706-d1e211": {
@@ -63,11 +82,17 @@
       "No creature, under any hypothesis, is everywhere; hence omnipresence (like natural eternity) is incommunicable to creatures.",
       "The ubiquitarian claim that Christ's body/flesh is everywhere is a heretical error, since the body, though hypostatically united to the divine person, remains a creature and not itself God."
     ],
-    "concepts": ["ubiquitarianism (condemned)", "hypostatic union does not divinize Christ's humanity", "incommunicability of eternity and omnipresence"],
+    "concepts": [
+      "ubiquitarianism (condemned)",
+      "hypostatic union does not divinize Christ's humanity",
+      "incommunicability of eternity and omnipresence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39706-d1e202"]
+      "context_ids": [
+        "bt67yj-k39706-d1e202"
+      ]
     }
   },
   "bt67yj-k39706-d1e240": {
@@ -75,21 +100,30 @@
     "claims": [
       "Cyril's statement that angels are 'everywhere present' does not attribute omnipresence to any individual angel, but means that God's providence ensures some angel is present wherever human beings are."
     ],
-    "concepts": ["angelic ministry", "distributive vs. singular omnipresence"],
+    "concepts": [
+      "angelic ministry",
+      "distributive vs. singular omnipresence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39706-d1e211"]
+      "context_ids": [
+        "bt67yj-k39706-d1e211"
+      ]
     }
   },
   "bt67yj-k39706-d1e264": {
     "summary": "A closing bibliographic paragraph directing the reader to Aquinas's fuller treatment of this question in several places: on this distinction of the Sentences, in the Summa (the question and articles already cited), in the Quodlibetal Questions (XI, q.1, a.2), and in the Summa contra Gentiles (III.68 and IV.16–17).",
     "claims": [],
-    "concepts": ["bibliographic cross-reference"],
+    "concepts": [
+      "bibliographic cross-reference"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39706-d1e240"]
+      "context_ids": [
+        "bt67yj-k39706-d1e240"
+      ]
     }
   },
   "bt67yj-k39706": {
@@ -99,9 +133,14 @@
       "The ubiquitarian claim that Christ's body is everywhere is heretical, since the body remains a creature despite the hypostatic union.",
       "Statements about angels being 'everywhere' refer distributively to God's providential deployment of angelic ministry, not to any single angel's omnipresence."
     ],
-    "concepts": ["primary/per se omnipresence", "incommunicability of divine attributes", "ubiquitarianism", "hypostatic union"],
+    "concepts": [
+      "primary/per se omnipresence",
+      "incommunicability of divine attributes",
+      "ubiquitarianism",
+      "hypostatic union"
+    ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-k39706-d1e106",

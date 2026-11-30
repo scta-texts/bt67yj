@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-09-24T00:00:00Z",
     "model": "claude-sonnet-5",
     "prompt_version": "interpretation-v1",
@@ -14,7 +15,10 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39381-Hd1e101", "bt67yj-k39381-Hd1e103"]
+      "context_ids": [
+        "bt67yj-k39381-Hd1e101",
+        "bt67yj-k39381-Hd1e103"
+      ]
     }
   },
   "bt67yj-k39381-d1e113": {
@@ -24,11 +28,18 @@
       "This special indwelling belongs only to those whom God graciously governs — those pardoned of sin and justified by the spirit of adoption — not to everyone who merely knows God or is instrumental in others' salvation.",
       "The scriptural language of God 'dwelling' in the just is a metaphor transferred from the human practice of inhabiting places one loves."
     ],
-    "concepts": ["indwelling of God (inhabitatio)", "grace and justification", "temple/habitaculum metaphor", "special vs. general modes of divine presence"],
+    "concepts": [
+      "indwelling of God (inhabitatio)",
+      "grace and justification",
+      "temple/habitaculum metaphor",
+      "special vs. general modes of divine presence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39381-d1e106"]
+      "context_ids": [
+        "bt67yj-k39381-d1e106"
+      ]
     }
   },
   "bt67yj-k39381-d1e163": {
@@ -38,11 +49,18 @@
       "God's presence in Christ the man is the most excellent and ineffable mode of indwelling, grounded in the hypostatic union rather than in mere figurative or symbolic presence.",
       "Because of this union, it is proper to say that divinity is incarnate and incorporated in the assumed humanity of Christ."
     ],
-    "concepts": ["hypostatic union", "indwelling of God in Christ", "gradation of grace and beatitude", "bodily vs. figurative presence"],
+    "concepts": [
+      "hypostatic union",
+      "indwelling of God in Christ",
+      "gradation of grace and beatitude",
+      "bodily vs. figurative presence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39381-d1e113"]
+      "context_ids": [
+        "bt67yj-k39381-d1e113"
+      ]
     }
   },
   "bt67yj-k39381": {
@@ -51,9 +69,14 @@
       "Beyond the general modes of omnipresence, God dwells specially in the just and holy by grace.",
       "This graced indwelling admits of degrees, culminating uniquely and ineffably in Christ through the hypostatic union."
     ],
-    "concepts": ["indwelling of God", "grace", "hypostatic union", "gradation of presence by holiness"],
+    "concepts": [
+      "indwelling of God",
+      "grace",
+      "hypostatic union",
+      "gradation of presence by holiness"
+    ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-k39381-d1e106",

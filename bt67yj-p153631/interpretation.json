@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-09-24T00:00:00Z",
     "model": "claude-sonnet-5",
     "prompt_version": "interpretation-v1",
@@ -14,7 +15,10 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-Hd1e101", "bt67yj-p153631-Hd1e103"]
+      "context_ids": [
+        "bt67yj-p153631-Hd1e101",
+        "bt67yj-p153631-Hd1e103"
+      ]
     }
   },
   "bt67yj-p153631-d1e111": {
@@ -23,11 +27,17 @@
       "The 'authority' at issue in the question is specifically the power of a superior over subjects (rulers, magistrates, officials), not power or capacity in the broadest sense.",
       "Romans 13's dictum that all power is from God applies properly to this sense of authority as superiority over subjects."
     ],
-    "concepts": ["potestas as superioritas (rulership over subjects)", "disambiguation of 'power'", "Romans 13"],
+    "concepts": [
+      "potestas as superioritas (rulership over subjects)",
+      "disambiguation of 'power'",
+      "Romans 13"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-d1e106"]
+      "context_ids": [
+        "bt67yj-p153631-d1e106"
+      ]
     }
   },
   "bt67yj-p153631-d1e142": {
@@ -36,11 +46,16 @@
       "Subjects owe obedience to all legitimate authority, according to sound Catholic doctrine grounded in Scripture.",
       "This obligation extends even to wicked and unbelieving rulers, as it did for Christians under the pagan emperors of the early Church."
     ],
-    "concepts": ["duty of obedience to authority", "obedience owed even to unjust or unbelieving rulers"],
+    "concepts": [
+      "duty of obedience to authority",
+      "obedience owed even to unjust or unbelieving rulers"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-d1e111"]
+      "context_ids": [
+        "bt67yj-p153631-d1e111"
+      ]
     }
   },
   "bt67yj-p153631-d1e165": {
@@ -49,11 +64,16 @@
       "The question concerns authority taken concretely (as embodied in particular rulers), not abstractly.",
       "Authority taken abstractly is by definition legitimate and divinely ordained, and can never rightly be resisted."
     ],
-    "concepts": ["concrete vs. abstract sense of 'authority'", "authority as inherently legitimate in the abstract"],
+    "concepts": [
+      "concrete vs. abstract sense of 'authority'",
+      "authority as inherently legitimate in the abstract"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-d1e142"]
+      "context_ids": [
+        "bt67yj-p153631-d1e142"
+      ]
     }
   },
   "bt67yj-p153631-d1e187": {
@@ -62,11 +82,16 @@
       "The question concerns two possible forms of resistance: simple disobedience and forcible resistance.",
       "It is never lawful to resist a superior who exercises authority rightly and within the God-derived limits of that authority."
     ],
-    "concepts": ["simple disobedience vs. forcible resistance", "limits of authority derived from God"],
+    "concepts": [
+      "simple disobedience vs. forcible resistance",
+      "limits of authority derived from God"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-d1e165"]
+      "context_ids": [
+        "bt67yj-p153631-d1e165"
+      ]
     }
   },
   "bt67yj-p153631-d1e218": {
@@ -75,11 +100,17 @@
       "When a superior commands something good or indifferent but beyond his proper authority, the subject is not strictly obligated to obey, yet is usually still bound to comply to avoid scandal.",
       "Christ's payment of the temple tax exemplifies voluntary compliance with an improperly authorized command, undertaken to avoid scandal rather than out of strict obligation."
     ],
-    "concepts": ["defect of authority (excess of proper limits)", "avoidance of scandal", "Christ's example of the temple tax"],
+    "concepts": [
+      "defect of authority (excess of proper limits)",
+      "avoidance of scandal",
+      "Christ's example of the temple tax"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-d1e187"]
+      "context_ids": [
+        "bt67yj-p153631-d1e187"
+      ]
     }
   },
   "bt67yj-p153631-d1e247": {
@@ -88,11 +119,17 @@
       "When authority commands something evil or contrary to God's law, obedience must never be given, because such a command subverts the order of the supreme (divine) authority.",
       "Scriptural and patristic exempla (Peter and the apostles, the Maccabees, the three youths in Babylon, Augustine's teaching) establish and illustrate the principle that a lower authority commanding wrongdoing may and must be disregarded out of obedience to the higher authority."
     ],
-    "concepts": ["disobedience obligatory when commanded evil", "hierarchy of authorities (lesser vs. supreme)", "scriptural and patristic exempla of righteous disobedience"],
+    "concepts": [
+      "disobedience obligatory when commanded evil",
+      "hierarchy of authorities (lesser vs. supreme)",
+      "scriptural and patristic exempla of righteous disobedience"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-d1e218"]
+      "context_ids": [
+        "bt67yj-p153631-d1e218"
+      ]
     }
   },
   "bt67yj-p153631-d1e302": {
@@ -102,11 +139,17 @@
       "The rationale is that public authority resides in the collective body (nobles and people), giving it the standing to vindicate itself against manifest tyranny, to choose a legitimate ruler, and to remove one already chosen for just cause.",
       "This position is supported by the biblical precedent of Rehoboam and by Augustine's statements."
     ],
-    "concepts": ["collective vs. private resistance to tyranny", "public authority residing in nobles and people", "just deposition of a tyrant"],
+    "concepts": [
+      "collective vs. private resistance to tyranny",
+      "public authority residing in nobles and people",
+      "just deposition of a tyrant"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-d1e247"]
+      "context_ids": [
+        "bt67yj-p153631-d1e247"
+      ]
     }
   },
   "bt67yj-p153631-d1e335": {
@@ -115,11 +158,17 @@
       "No private individual may forcibly resist, and still less kill, even a tyrannical superior, per the Decalogue and the Council of Constance's condemnation of tyrannicide.",
       "David's sparing of Saul, despite having the opportunity and despite Saul's tyranny, exemplifies and confirms this prohibition on private resistance and tyrannicide."
     ],
-    "concepts": ["prohibition of private resistance and tyrannicide", "Council of Constance's condemnation of tyrannicide", "David and Saul as scriptural exemplum"],
+    "concepts": [
+      "prohibition of private resistance and tyrannicide",
+      "Council of Constance's condemnation of tyrannicide",
+      "David and Saul as scriptural exemplum"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-d1e302"]
+      "context_ids": [
+        "bt67yj-p153631-d1e302"
+      ]
     }
   },
   "bt67yj-p153631-d1e367": {
@@ -127,11 +176,16 @@
     "claims": [
       "Cyprian's testimony that Christians patiently submit to unjust violence, trusting in future divine vindication rather than resisting, is cited as confirming the doctrine of non-resistance by private individuals."
     ],
-    "concepts": ["Cyprian's testimony on Christian non-resistance", "patientia grounded in trust in divine vengeance"],
+    "concepts": [
+      "Cyprian's testimony on Christian non-resistance",
+      "patientia grounded in trust in divine vengeance"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-p153631-d1e335"]
+      "context_ids": [
+        "bt67yj-p153631-d1e335"
+      ]
     }
   },
   "bt67yj-p153631": {
@@ -142,9 +196,16 @@
       "A superior's command exceeding his authority need not be strictly obeyed if good or indifferent, though compliance to avoid scandal is usually advisable; a command to do evil must never be obeyed.",
       "The collective body of a kingdom (nobles and people) may sometimes justly resist or depose a tyrant, but private individuals may never forcibly resist, and none may ever kill, even a tyrannical ruler."
     ],
-    "concepts": ["potestas as superioritas", "abstract vs. concrete authority", "limits of legitimate authority", "obligatory disobedience to evil commands", "collective vs. private resistance to tyranny", "prohibition of tyrannicide"],
+    "concepts": [
+      "potestas as superioritas",
+      "abstract vs. concrete authority",
+      "limits of legitimate authority",
+      "obligatory disobedience to evil commands",
+      "collective vs. private resistance to tyranny",
+      "prohibition of tyrannicide"
+    ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-p153631-d1e106",

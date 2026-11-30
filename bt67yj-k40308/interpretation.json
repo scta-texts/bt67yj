@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-09-24T00:00:00Z",
     "model": "claude-sonnet-5",
     "prompt_version": "interpretation-v1",
@@ -14,7 +15,10 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k40308-Hd1e101", "bt67yj-k40308-Hd1e103"]
+      "context_ids": [
+        "bt67yj-k40308-Hd1e101",
+        "bt67yj-k40308-Hd1e103"
+      ]
     }
   },
   "bt67yj-k40308-d1e113": {
@@ -25,11 +29,18 @@
       "Only sin — a privation, not a positive thing, and never caused by God — constitutes true spiritual uncleanness before God.",
       "The Manichaean denial of the reality of Christ's flesh stemmed from the mistaken worry that God would be defiled by assuming a body from a woman's womb."
     ],
-    "concepts": ["divine impassibility", "sin as privation rather than a positive entity", "anti-Manichaean polemic", "physical vs. spiritual uncleanness"],
+    "concepts": [
+      "divine impassibility",
+      "sin as privation rather than a positive entity",
+      "anti-Manichaean polemic",
+      "physical vs. spiritual uncleanness"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k40308-d1e106"]
+      "context_ids": [
+        "bt67yj-k40308-d1e106"
+      ]
     }
   },
   "bt67yj-k40308": {
@@ -38,9 +49,14 @@
       "God's presence in all things, including physically unclean ones, does not defile him, because of his impassible nature and because sin (the only true 'uncleanness' before God) is a privation, not a thing, which God never causes.",
       "The Manichaean rejection of the true incarnation of Christ was rooted in a mistaken worry about divine defilement by fleshly matter."
     ],
-    "concepts": ["divine impassibility", "sin as privation", "anti-Manichaean polemic", "incarnation and bodily reality of Christ"],
+    "concepts": [
+      "divine impassibility",
+      "sin as privation",
+      "anti-Manichaean polemic",
+      "incarnation and bodily reality of Christ"
+    ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-k40308-d1e106",

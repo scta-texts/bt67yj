@@ -1,12 +1,15 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
     "generated_at": "2026-10-03T00:00:00Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-ancestors-v1",
-    "source_commit": "4044081",
+    "source_commit": "40440813b174296eb4641b852abcfb2468955fab",
     "generation_method": "hierarchical",
-    "scope": "Distinctio entries for Liber 1 d.37 and Liber 2 d.44, and partial entries for Liber 1, Liber 2, and the whole work, built from the item interpretations available at generation time"
+    "scope": "Distinctio entries for Liber 1 d.37 and Liber 2 d.44, and partial entries for Liber 1, Liber 2, and the whole work, built from the item interpretations available at generation time",
+    "source_structure": "/scta-projectfiles/bt67yj.xml",
+    "structure_commit": "c296c6eee3608eeffcc41f02c1e41d0f8eff7911"
   },
   "bt67yj-a1e360": {
     "summary": "Distinctio 37 of Estius's commentary on Book 1 covers the presence of God in creatures, in place, and in time across six capitula. It establishes from Scripture and the Fathers that God is everywhere, and sets out the threefold scholastic mode of presence (by power, by presence, by essence), using Cajetan's distinction between immediacy of virtue and immediacy of suppositum to separate power from essence (c.1). It adds a special graced indwelling in the just, which admits degrees and culminates uniquely in Christ through the hypostatic union (c.2). It distinguishes circumscriptive, definitive, and eminent being-in-place, proper respectively to bodies, angels, and God, and applies a parallel scheme to time, with God as immutable cause and measure (c.3). It argues that omnipresence in the proper sense belongs to God alone and cannot be communicated, which rules out the ubiquitarian doctrine of Christ's body (c.4). It denies that God was literally 'somewhere' before creation or is actually present in imaginary spaces beyond the world: God dwells in himself, and following Scotus and Bonaventure is at most potentially present there (c.5). It closes by explaining why God is not defiled by the things he is in, namely divine impassibility and sin understood as privation, which also exposes the root of the Manichaean denial of Christ's real flesh (c.6).",
@@ -33,7 +36,7 @@
       "anti-Manichaean polemic"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-k39009",
@@ -47,7 +50,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T00:00:00Z",
-      "source_commit": "4044081",
+      "source_commit": "40440813b174296eb4641b852abcfb2468955fab",
       "source_structure": "~/Projects/scta/scta-projectfiles/bt67yj.xml",
       "alias": "bt67yj-l1d37"
     }
@@ -73,7 +76,7 @@
       "prohibition of tyrannicide"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-p153363",
@@ -83,7 +86,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T00:00:00Z",
-      "source_commit": "4044081",
+      "source_commit": "40440813b174296eb4641b852abcfb2468955fab",
       "source_structure": "~/Projects/scta/scta-projectfiles/bt67yj.xml",
       "alias": "bt67yj-l2d44"
     }
@@ -105,7 +108,7 @@
       "divine impassibility"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-a1e360"
@@ -115,7 +118,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T00:00:00Z",
-      "source_commit": "4044081",
+      "source_commit": "40440813b174296eb4641b852abcfb2468955fab",
       "source_structure": "~/Projects/scta/scta-projectfiles/bt67yj.xml",
       "alias": "bt67yj-l1"
     }
@@ -136,7 +139,7 @@
       "prohibition of tyrannicide"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-a1e815"
@@ -146,7 +149,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T00:00:00Z",
-      "source_commit": "4044081",
+      "source_commit": "40440813b174296eb4641b852abcfb2468955fab",
       "source_structure": "~/Projects/scta/scta-projectfiles/bt67yj.xml"
     }
   },
@@ -177,7 +180,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T00:00:00Z",
-      "source_commit": "4044081",
+      "source_commit": "40440813b174296eb4641b852abcfb2468955fab",
       "source_structure": "~/Projects/scta/scta-projectfiles/bt67yj.xml"
     }
   }

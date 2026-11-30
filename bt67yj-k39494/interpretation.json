@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-09-24T00:00:00Z",
     "model": "claude-sonnet-5",
     "prompt_version": "interpretation-v1",
@@ -14,7 +15,10 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39494-Hd1e101", "bt67yj-k39494-Hd1e103"]
+      "context_ids": [
+        "bt67yj-k39494-Hd1e101",
+        "bt67yj-k39494-Hd1e103"
+      ]
     }
   },
   "bt67yj-k39494-d1e111": {
@@ -23,11 +27,16 @@
       "Because God is in all things, God must also be in place and in time, though not in the manner of creatures.",
       "Understanding this requires distinguishing three modes of being in a place."
     ],
-    "concepts": ["God in place and time", "analogy of presence"],
+    "concepts": [
+      "God in place and time",
+      "analogy of presence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39494-d1e106"]
+      "context_ids": [
+        "bt67yj-k39494-d1e106"
+      ]
     }
   },
   "bt67yj-k39494-d1e127": {
@@ -37,11 +46,17 @@
       "Scripture and the Fathers deny that God is circumscriptively contained by any place.",
       "Locative and corporeal language predicated of God in Scripture is metaphorical, accommodated to human modes of understanding, and signifies God's presence or operation rather than literal spatial containment."
     ],
-    "concepts": ["circumscriptive presence", "incorporeality of God", "scriptural anthropomorphism/accommodation"],
+    "concepts": [
+      "circumscriptive presence",
+      "incorporeality of God",
+      "scriptural anthropomorphism/accommodation"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39494-d1e111"]
+      "context_ids": [
+        "bt67yj-k39494-d1e111"
+      ]
     }
   },
   "bt67yj-k39494-d1e196": {
@@ -51,11 +66,17 @@
       "Angels are present definitively, spiritually, wherever they act or operate.",
       "Because their power is finite, angels cannot naturally be simultaneously present and operative in multiple places, and the extent of their presence is bounded by the extent of their operation."
     ],
-    "concepts": ["definitive presence", "angelic presence and operation", "finitude of created spiritual power"],
+    "concepts": [
+      "definitive presence",
+      "angelic presence and operation",
+      "finitude of created spiritual power"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39494-d1e127"]
+      "context_ids": [
+        "bt67yj-k39494-d1e127"
+      ]
     }
   },
   "bt67yj-k39494-d1e242": {
@@ -64,11 +85,16 @@
       "Eminent presence in place has two aspects: giving being to place as its locating cause, and filling place by giving being to what is located in it.",
       "Eminent presence is the most excellent mode and the one proper to God."
     ],
-    "concepts": ["eminent presence", "God as cause of place and of located things"],
+    "concepts": [
+      "eminent presence",
+      "God as cause of place and of located things"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39494-d1e196"]
+      "context_ids": [
+        "bt67yj-k39494-d1e196"
+      ]
     }
   },
   "bt67yj-k39494-d1e273": {
@@ -78,11 +104,17 @@
       "God is in time as the immutable, immense author and measure of all temporal change, a mode proper to him alone.",
       "God is rightly said to be outside and above all time and place."
     ],
-    "concepts": ["God and time", "aevum vs. tempus", "divine immutability and transcendence of time"],
+    "concepts": [
+      "God and time",
+      "aevum vs. tempus",
+      "divine immutability and transcendence of time"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39494-d1e242"]
+      "context_ids": [
+        "bt67yj-k39494-d1e242"
+      ]
     }
   },
   "bt67yj-k39494": {
@@ -92,9 +124,13 @@
       "A parallel threefold distinction applies to being in time, with God's mode being that of the immutable cause and measure of all time.",
       "God transcends both place and time while being truly, though uniquely, 'in' both."
     ],
-    "concepts": ["circumscriptive/definitive/eminent presence", "God and time", "divine transcendence"],
+    "concepts": [
+      "circumscriptive/definitive/eminent presence",
+      "God and time",
+      "divine transcendence"
+    ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-k39494-d1e106",

@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-09-24T00:00:00Z",
     "model": "claude-sonnet-5",
     "prompt_version": "interpretation-v1",
@@ -14,7 +15,10 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39009-Hd1e101", "bt67yj-k39009-Hd1e103"]
+      "context_ids": [
+        "bt67yj-k39009-Hd1e101",
+        "bt67yj-k39009-Hd1e103"
+      ]
     }
   },
   "bt67yj-k39009-d1e117": {
@@ -25,11 +29,17 @@
       "There are three ways in which God is understood to be in all created things: through power, presence, and essence.",
       "God's presence in things by these three modes commends divine providence against those who deny God's immediate governance of creatures."
     ],
-    "concepts": ["divine omnipresence", "power/presence/essence (potentia/praesentia/essentia)", "divine providence"],
+    "concepts": [
+      "divine omnipresence",
+      "power/presence/essence (potentia/praesentia/essentia)",
+      "divine providence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39009-d1e106"]
+      "context_ids": [
+        "bt67yj-k39009-d1e106"
+      ]
     }
   },
   "bt67yj-k39009-d1e230": {
@@ -38,11 +48,17 @@
       "God is said to be in all things by presence because all things that happen anywhere are seen and beheld by him as if placed in his sight.",
       "This mode of presence commends divine providence and knowledge of singular things, against those who deny that God attends to the particulars of the world."
     ],
-    "concepts": ["presence (praesentia)", "divine knowledge of particulars", "divine providence"],
+    "concepts": [
+      "presence (praesentia)",
+      "divine knowledge of particulars",
+      "divine providence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39009-d1e117"]
+      "context_ids": [
+        "bt67yj-k39009-d1e117"
+      ]
     }
   },
   "bt67yj-k39009-d1e281": {
@@ -51,11 +67,17 @@
       "According to some, God is said to be in all things by essence because his substance is nowhere absent and is wholly and intimately present, in itself, to every single thing.",
       "This mode is proper to God alone and incommunicable, though the soul's presence to the whole body and its parts offers a faint vestige or image of it."
     ],
-    "concepts": ["essence (essentia)", "soul-body analogy", "incommunicability of the divine mode of presence"],
+    "concepts": [
+      "essence (essentia)",
+      "soul-body analogy",
+      "incommunicability of the divine mode of presence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39009-d1e230"]
+      "context_ids": [
+        "bt67yj-k39009-d1e230"
+      ]
     }
   },
   "bt67yj-k39009-d1e321": {
@@ -65,11 +87,18 @@
       "The Master (Lombard) objects that this explanation, though true, does not capture the full sense of 'God is everywhere by essence.'",
       "Aquinas himself later concedes the insufficiency of that earlier explanation and clarifies, in the Summa, that God is in things by essence inasmuch as his substance is present to all as the cause of being."
     ],
-    "concepts": ["essence and operation", "identity of divine power and essence", "God as cause of being", "reception and correction of a theological explanation across works"],
+    "concepts": [
+      "essence and operation",
+      "identity of divine power and essence",
+      "God as cause of being",
+      "reception and correction of a theological explanation across works"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39009-d1e281"]
+      "context_ids": [
+        "bt67yj-k39009-d1e281"
+      ]
     }
   },
   "bt67yj-k39009-d1e411": {
@@ -78,21 +107,31 @@
       "The mode by power and the mode by essence differ: power implies immediacy of virtue with respect to everything about all things, whereas essence implies immediacy of the divine suppositum with respect only to the very being of each thing.",
       "Denying God's immediate presence by essence, while granting it by power, is contrary to Catholic truth."
     ],
-    "concepts": ["immediacy of virtue vs. immediacy of suppositum", "power (potentia) vs. essence (essentia) as modes of presence", "Cajetan's distinction"],
+    "concepts": [
+      "immediacy of virtue vs. immediacy of suppositum",
+      "power (potentia) vs. essence (essentia) as modes of presence",
+      "Cajetan's distinction"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39009-d1e321"]
+      "context_ids": [
+        "bt67yj-k39009-d1e321"
+      ]
     }
   },
   "bt67yj-k39009-d1e459": {
     "summary": "A brief closing paragraph directing the reader to further discussion of God's existing-in-all-things in Augustine's Letter 57 to Dardanus and in Book 8 of On Genesis Against the Manichees, chapter 26.",
     "claims": [],
-    "concepts": ["bibliographic cross-reference"],
+    "concepts": [
+      "bibliographic cross-reference"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["bt67yj-k39009-d1e411"]
+      "context_ids": [
+        "bt67yj-k39009-d1e411"
+      ]
     }
   },
   "bt67yj-k39009": {
@@ -103,9 +142,14 @@
       "The mode 'by essence' admits of more than one theological account, and later authors (including Aquinas himself) refined the earlier explanation to say God is present by essence insofar as he is the cause of being to all things.",
       "The modes of power and essence are formally distinct: power concerns immediacy of virtue over everything about a thing; essence concerns immediacy of the divine suppositum with respect to the thing's very being."
     ],
-    "concepts": ["divine omnipresence", "power/presence/essence", "divine providence", "cause of being"],
+    "concepts": [
+      "divine omnipresence",
+      "power/presence/essence",
+      "divine providence",
+      "cause of being"
+    ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "bt67yj-k39009-d1e106",
