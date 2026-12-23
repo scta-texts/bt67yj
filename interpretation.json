@@ -124,11 +124,13 @@
     }
   },
   "bt67yj-a1e459": {
-    "summary": "Partial summary: of the 44 distinctions of Estius's commentary on Book 2 of the Sentences, this entry rests only on Distinctio 44, the last distinction, which is the only one with interpretations so far, and must not be read as a summary of the whole book. Within that coverage, Book 2 ends with two questions about power. The power to sin is from God as natural faculty and as unimpeded ability to act, but not as defectibility, which comes from the creature's being made from nothing. Authority is divinely ordained and owed obedience within its bounds, but never in commands to do evil. A realm acting collectively may sometimes resist or depose a tyrant, but private persons may not forcibly resist him and no one may kill him.",
+    "summary": "Partial summary: of the 44 distinctions of Estius's commentary on Book 2 of the Sentences, this entry rests only on Distinctiones 2 and 44, the only ones with interpretations so far, and must not be read as a summary of the whole book. In d. 2 Estius holds that angels were created together with the world, in the empyrean, and that they are in place definitively, by operation or by presiding over bodies and not by essence. Book 2 ends with two questions about power. The power to sin is from God as natural faculty and as unimpeded ability to act, but not as defectibility, which comes from the creature's being made from nothing. Authority is divinely ordained and owed obedience within its bounds, but never in commands to do evil. A realm acting collectively may sometimes resist or depose a tyrant, but private persons may not forcibly resist him and no one may kill him.",
     "claims": [
       "(From d.44) The power to sin is from God as faculty and as unimpeded ability to act, but defectibility comes from the creature's origin ex nihilo.",
       "(From d.44) Authority is divinely ordained and owed obedience within its bounds, but commands to do evil must be refused.",
-      "(From d.44) Collective resistance to or deposition of a tyrant may sometimes be just, but private forcible resistance and tyrannicide are never lawful."
+      "(From d.44) Collective resistance to or deposition of a tyrant may sometimes be just, but private forcible resistance and tyrannicide are never lawful.",
+      "(From l2d2) Angels are not in place by their essence but by operation or by presiding over bodies.",
+      "(From l2d2) The existence of angels is of faith and only probable by reason."
     ],
     "concepts": [
       "potentia peccandi (threefold distinction)",
@@ -136,29 +138,33 @@
       "divine permission of evil",
       "limits of legitimate authority",
       "collective vs. private resistance to tyranny",
-      "prohibition of tyrannicide"
+      "prohibition of tyrannicide",
+      "existence of angels",
+      "angelic place",
+      "empyrean heaven"
     ],
     "_metadata": {
       "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
+        "bt67yj-a1e472",
         "bt67yj-a1e815"
       ],
       "partial": true,
-      "coverage": "1 of 44 direct children have interpretations",
-      "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-ancestors-v1",
-      "generated_at": "2026-10-03T00:00:00Z",
-      "source_commit": "40440813b174296eb4641b852abcfb2468955fab",
-      "source_structure": "~/Projects/scta/scta-projectfiles/bt67yj.xml"
+      "coverage": "2 of 44 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:43:48Z",
+      "source_commit": "ec459bd792d2f72cb072fa012e6f352844ba1698"
     }
   },
   "bt67yj": {
-    "summary": "Partial summary: this entry for Guillelmus Estius's Commentarius in Libros Sententiarum rests only on Liber 1, Distinctio 37 and Liber 2, Distinctio 44, the only distinctions with interpretations so far. It must not be read as a summary of the whole work. On that narrow basis, the commentary is a scholastic exposition of Lombard's Sentences, chapter by chapter. Estius weighs Scripture, the Fathers (especially Augustine), and scholastic authorities (Aquinas, Cajetan, Scotus, Bonaventure). He sorts out questions by drawing distinctions, and he sets his positions against heretical positions such as ubiquitarianism, Manichaeism, and Pelagianism. In Book 1 (d.37) he treats the modes of God's presence in creatures, place, and time, and holds that omnipresence belongs to God alone. In Book 2 (d.44) he treats whether the power to sin is from God and the limits of obedience to authority, including resistance to tyrants.",
+    "summary": "Partial summary: this entry for Guillelmus Estius's Commentarius in Libros Sententiarum rests only on Liber 1, Distinctio 37 and Liber 2, Distinctiones 2 and 44, the only distinctions with interpretations so far. It must not be read as a summary of the whole work. On that narrow basis, the commentary is a scholastic exposition of Lombard's Sentences, chapter by chapter. Estius weighs Scripture, the Fathers (especially Augustine), and scholastic authorities (Aquinas, Cajetan, Scotus, Bonaventure). He sorts out questions by drawing distinctions, and he sets his positions against heretical positions such as ubiquitarianism, Manichaeism, and Pelagianism. In Book 1 (d.37) he treats the modes of God's presence in creatures, place, and time, and holds that omnipresence belongs to God alone. In Book 2 (d.2) he places angels by their operation or their presiding over bodies. In d.44 he treats whether the power to sin is from God and the limits of obedience to authority, including resistance to tyrants.",
     "claims": [
       "(From l1d37) Omnipresence belongs properly to God alone, who is in all things by power, presence, and essence, and in place and time eminently.",
       "(From l2d44) Defectibility, the root of the power to sin, comes not from God but from the creature's origin ex nihilo.",
-      "(From l2d44) Obedience to authority is bounded: evil commands must be refused, and tyrants may be resisted collectively but never killed."
+      "(From l2d44) Obedience to authority is bounded: evil commands must be refused, and tyrants may be resisted collectively but never killed.",
+      "(From l2d2) Angels are not in place by their essence but by operation or by presiding over bodies.",
+      "(From l2d2) The existence of angels is of faith and only probable by reason."
     ],
     "concepts": [
       "divine omnipresence",
@@ -166,7 +172,10 @@
       "potentia peccandi",
       "limits of legitimate authority",
       "anti-heretical polemic",
-      "patristic and scholastic authority"
+      "patristic and scholastic authority",
+      "existence of angels",
+      "angelic place",
+      "empyrean heaven"
     ],
     "_metadata": {
       "level": "work",
@@ -176,12 +185,42 @@
         "bt67yj-a1e459"
       ],
       "partial": true,
-      "coverage": "2 of 2 direct children have interpretations; both are themselves partial (Liber 1: 1 of 48 distinctiones; Liber 2: 1 of 44 distinctiones)",
-      "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-ancestors-v1",
-      "generated_at": "2026-10-03T00:00:00Z",
-      "source_commit": "40440813b174296eb4641b852abcfb2468955fab",
-      "source_structure": "~/Projects/scta/scta-projectfiles/bt67yj.xml"
+      "coverage": "2 of 2 direct children have interpretations",
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:43:48Z",
+      "source_commit": "ec459bd792d2f72cb072fa012e6f352844ba1698"
+    }
+  },
+  "bt67yj-a1e472": {
+    "summary": "On the existence, creation and place of the angels. That angels exist is of faith and only probable by reason. They were created together with the world, in the empyrean. After weighing Scotus, Biel, Cajetan and Durandus, Estius holds that they are in place definitively, by operation or by presiding over bodies, and not by essence.",
+    "claims": [
+      "The existence of angels is credible but can't be demonstrated.",
+      "Angels were created together with bodies and with their place.",
+      "Angels are not in place by their essence.",
+      "Angels are completely present where they act, and incompletely where they only preside or guard."
+    ],
+    "concepts": [
+      "angelic place",
+      "existence of angels",
+      "simultaneous creation",
+      "empyrean heaven",
+      "presiding over bodies"
+    ],
+    "_metadata": {
+      "level": "distinction",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "bt67yj-p005094",
+        "bt67yj-p005442",
+        "bt67yj-p005750",
+        "bt67yj-p006438",
+        "bt67yj-p006775",
+        "bt67yj-p007032",
+        "bt67yj-p007381"
+      ],
+      "model": "claude-opus-5-6",
+      "generated_at": "2026-12-23T04:43:48Z",
+      "source_commit": "ec459bd792d2f72cb072fa012e6f352844ba1698"
     }
   }
 }
